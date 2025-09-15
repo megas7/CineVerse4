@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Movie - CineVerse1</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>CineVerse1</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="#">Discover</a>
+    <a href="#">My Watchlist</a>
+  </nav>
+</header>
+<section class="hero" id="hero">
+  <div class="hero-content">
+    <h2 id="title"></h2>
+    <p id="meta"></p>
+    <button id="play">Play Movie</button>
+    <button id="watch">Watch Trailer</button>
+    <button id="watchlist">Add to Watchlist</button>
+  </div>
+</section>
+<section class="details">
+  <img id="poster" alt="Poster">
+  <div class="details-content">
+    <h3>Overview</h3>
+    <p id="overview"></p>
+    <h3>Cast</h3>
+    <div class="cast-list" id="cast"></div>
+    <h3>Movie Details</h3>
+    <p>Release Date: <span id="year"></span></p>
+    <p>Director: <span id="director"></span></p>
+    <p>Rating: <span id="rating"></span></p>
+  </div>
+</section>
+<div id="modal" class="hidden">
+  <div id="modal-inner">
+    <button id="modal-close">Close</button>
+    <div id="modal-content"></div>
+  </div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/webtorrent@latest/webtorrent.min.js"></script>
+<script src="modal.js"></script>
+<script src="movie.js"></script>
+</body>
+</html>
