@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Movie - CineVerse1</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="main-header">
+  <div class="logo">CineVerse1</div>
+  <nav class="nav-links">
+    <a href="index.html" class="active">Home</a>
+    <div class="dropdown">
+      <a href="#" class="dropbtn">Browse</a>
+      <div class="dropdown-content">
+        <a href="#">Genres</a>
+        <a href="#">Movies</a>
+        <a href="#">TV-Series</a>
+        <a href="#">Top IMDb</a>
+        <a href="#">Updates</a>
+      </div>
+    </div>
+  </nav>
+  <div class="search-bar">
+    <input type="text" placeholder="Search movies">
+  </div>
+</header>
+<section class="hero" id="hero">
+  <div class="hero-content">
+    <h2 id="title"></h2>
+    <p id="meta"></p>
+    <button id="play">Play Movie</button>
+    <button id="watch">Watch Trailer</button>
+    <button id="watchlist">Add to Watchlist</button>
+  </div>
+</section>
+<section class="details">
+  <img id="poster" alt="Poster">
+  <div class="details-content">
+    <h3>Overview</h3>
+    <p id="overview"></p>
+    <h3>Cast</h3>
+    <div class="cast-list" id="cast"></div>
+    <h3>Movie Details</h3>
+    <p>Release Date: <span id="year"></span></p>
+    <p>Director: <span id="director"></span></p>
+    <p>Rating: <span id="rating"></span></p>
+    <p>Age Rating: <span id="age"></span></p>
+  </div>
+</section>
+
+<div id="player-modal" class="modal hidden">
+  <div class="modal-inner">
+    <button id="player-close" class="modal-close">&times;</button>
+    <iframe id="player-frame" allow="autoplay"></iframe>
+  </div>
+</div>
+<script src="movie.js"></script>
+</body>
+</html>
