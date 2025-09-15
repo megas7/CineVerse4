@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CineVerse1</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>CineVerse1</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="#">Discover</a>
+    <a href="#">My Watchlist</a>
+  </nav>
+</header>
+<section class="hero" id="hero">
+  <div class="hero-content">
+    <h2 id="hero-title"></h2>
+    <p id="hero-overview"></p>
+    <button id="watch-trailer">Watch Trailer</button>
+    <a id="more-info" href="#"><button>More Info</button></a>
+  </div>
+</section>
+<section class="section">
+  <h3>Movies</h3>
+  <div class="movie-grid" id="movie-grid"></div>
+</section>
+<div id="modal" class="hidden">
+  <div id="modal-inner">
+    <button id="modal-close">Close</button>
+    <div id="modal-content"></div>
+  </div>
+</div>
+<script src="modal.js"></script>
+<script src="index.js"></script>
+</body>
+</html>
