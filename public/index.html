@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CineVerse1</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="main-header">
+  <div class="logo">CineVerse1</div>
+  <nav class="nav-links">
+    <a href="index.html" class="active">Home</a>
+    <div class="dropdown">
+      <a href="#" class="dropbtn">Browse</a>
+      <div class="dropdown-content">
+        <a href="#">Genres</a>
+        <a href="#">Movies</a>
+        <a href="#">TV-Series</a>
+        <a href="#">Top IMDb</a>
+        <a href="#">Updates</a>
+      </div>
+    </div>
+  </nav>
+  <div class="search-bar">
+    <input type="text" id="search-input" placeholder="Search movies">
+  </div>
+</header>
+
+<section class="hero" id="hero">
+  <div class="hero-content">
+    <h2 id="hero-title"></h2>
+    <p id="hero-overview"></p>
+    <div class="hero-buttons">
+      <button id="watch-trailer">Watch Trailer</button>
+      <a id="more-info" href="#" class="info-btn">More Info</a>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <h3>Top 10 Today</h3>
+  <div class="movie-row" id="top10"></div>
+</section>
+
+<section class="section">
+  <h3>Recommended</h3>
+  <div class="movie-row" id="recommended"></div>
+</section>
+
+<section class="section">
+  <h3>Latest Movies</h3>
+  <div class="movie-row" id="latest-movies"></div>
+</section>
+
+<section class="section">
+  <h3>Latest TV Shows</h3>
+  <div class="movie-row" id="latest-tv"></div>
+</section>
+<script src="index.js"></script>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Stream</title>
+  <style>
+    body,html {margin:0;padding:0;background:#000;height:100%;}
+    video {width:100%;height:100%;}
+  </style>
+  <script src="https://cdn.jsdelivr.net/npm/webtorrent@latest/webtorrent.min.js"></script>
+</head>
+<body>
+  <div id="status" style="color:#fff;padding:0.5rem;font-family:sans-serif"></div>
+  <video id="player" controls autoplay></video>
+  <script>
+    const params = new URLSearchParams(location.search);
+    const magnet = params.get('magnet');
+    const status = document.getElementById('status');
+    if (!magnet) {
+      status.textContent = 'No magnet link provided.';
+    } else {
+      const client = new WebTorrent();
+      client.add(magnet, torrent => {
+        status.textContent = `Downloading ${torrent.name}...`;
+
+        torrent.on('download', () => {
+          status.textContent = `Progress ${(torrent.progress * 100).toFixed(1)}%`;
+        });
+        torrent.on('done', () => {
+          status.textContent = 'Ready';
+        });
+        torrent.on('error', err => {
+          status.textContent = `Error: ${err.message}`;
+        });
+
+        const file = torrent.files.find(f => /\.mp4$|\.mkv$/i.test(f.name));
+        if (file) {
+          file.renderTo('video#player');
+        } else {
+          status.textContent = 'No playable video file found.';
+        }
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Admin Panel</title>
+  <link rel="stylesheet" href="/admin/admin.css" />
+</head>
+<body>
+  <div class="admin-container">
+    <aside class="sidebar">
+      <h2>Admin Panel</h2>
+      <nav>
+        <ul>
+          <li class="nav-item active" data-section="dashboard">Dashboard</li>
+          <li class="nav-item" data-section="movies">Movies</li>
+          <li class="nav-item" data-section="tv">TV Shows</li>
+          <li class="nav-item" data-section="users">Users</li>
+        </ul>
+      </nav>
+      <button id="logout">Logout</button>
+    </aside>
+    <main class="content">
+      <section id="dashboard" class="section active">
+        <h2>Add-on Status</h2>
+        <ul id="addonStatus">
+          <li>TMDB API Key: <span id="tmdbKeyStatus">checking...</span></li>
+          <li>TMDB Read Token: <span id="tmdbTokenStatus">checking...</span></li>
+          <li>WebTorrent: <span id="webtorrentStatus">checking...</span></li>
+        </ul>
+      </section>
+      <section id="movies" class="section">
+        <div class="section-header">
+          <h2>Movies</h2>
+          <button id="newMovie" class="add-btn">+ Add Movie</button>
+        </div>
+        <form id="movieForm">
+          <input type="hidden" id="movieId" />
+          <div class="form-row">
+            <input type="text" id="movieSearch" placeholder="Search TMDB" />
+            <button type="button" id="searchMovie">Search</button>
+          </div>
+          <div class="form-row"><input type="text" id="title" placeholder="Title" required /></div>
+          <div class="form-row"><textarea id="overview" placeholder="Overview" required></textarea></div>
+          <div class="form-row"><input type="text" id="poster" placeholder="Poster URL" /></div>
+          <div class="form-row"><input type="text" id="backdrop" placeholder="Backdrop URL" /></div>
+          <div class="form-row"><input type="text" id="trailer" placeholder="Trailer URL" /></div>
+          <div class="form-row"><input type="text" id="magnet" placeholder="Magnet URI" /></div>
+          <div class="form-row"><input type="text" id="cast" placeholder="Cast (comma separated)" /></div>
+          <button type="submit">Save</button>
+          <button type="button" id="cancelEdit">Cancel</button>
+        </form>
+        <div id="movieGrid" class="movie-grid"></div>
+      </section>
+      <section id="tv" class="section">
+        <div class="section-header">
+          <h2>TV Shows</h2>
+          <button id="newTv" class="add-btn">+ Add TV Show</button>
+        </div>
+        <form id="tvForm">
+          <input type="hidden" id="tvId" />
+          <div class="form-row">
+            <input type="text" id="tvSearch" placeholder="Search TMDB" />
+            <button type="button" id="searchTv">Search</button>
+          </div>
+          <div class="form-row"><input type="text" id="tvTitle" placeholder="Title" required /></div>
+          <div class="form-row"><textarea id="tvOverview" placeholder="Overview" required></textarea></div>
+          <div class="form-row"><input type="text" id="tvPoster" placeholder="Poster URL" /></div>
+          <div class="form-row"><input type="text" id="tvBackdrop" placeholder="Backdrop URL" /></div>
+          <div class="form-row"><input type="text" id="tvTrailer" placeholder="Trailer URL" /></div>
+          <div class="form-row"><input type="text" id="tvCast" placeholder="Cast (comma separated)" /></div>
+          <button type="submit">Save</button>
+          <button type="button" id="cancelTvEdit">Cancel</button>
+        </form>
+        <div id="tvGrid" class="tv-grid"></div>
+      </section>
+      <section id="users" class="section">
+        <h2>Users</h2>
+        <form id="userForm">
+          <div class="form-row"><input type="text" id="username" placeholder="Username" required /></div>
+          <div class="form-row"><input type="password" id="password" placeholder="Password" required /></div>
+          <button type="submit">Add User</button>
+        </form>
+        <ul id="userList"></ul>
+      </section>
+    </main>
+  </div>
+  <script src="/admin/admin.js"></script>
+</body>
+</html>
