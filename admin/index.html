@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Admin Panel</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Admin Panel</h1>
+    <button id="logout">Logout</button>
+
+    <section>
+      <h2>Add-on Status</h2>
+      <ul id="addonStatus">
+        <li>TMDB API Key: <span id="tmdbKeyStatus">checking...</span></li>
+        <li>TMDB Read Token: <span id="tmdbTokenStatus">checking...</span></li>
+        <li>WebTorrent: <span id="webtorrentStatus">checking...</span></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Movies</h2>
+      <div>
+        <input type="text" id="movieSearch" placeholder="Search TMDB" />
+        <button id="searchMovie">Search</button>
+      </div>
+      <form id="movieForm">
+        <input type="hidden" id="movieId" />
+        <input type="text" id="title" placeholder="Title" required />
+        <textarea id="overview" placeholder="Overview" required></textarea>
+        <input type="text" id="poster" placeholder="Poster URL" />
+        <input type="text" id="backdrop" placeholder="Backdrop URL" />
+        <input type="text" id="trailer" placeholder="Trailer URL" />
+        <input type="text" id="magnet" placeholder="Magnet URI" />
+        <input type="text" id="cast" placeholder="Cast (comma separated)" />
+        <button type="submit">Save</button>
+        <button type="button" id="cancelEdit" hidden>Cancel</button>
+      </form>
+      <ul id="movieList"></ul>
+    </section>
+
+    <section>
+      <h2>TV Shows</h2>
+      <div>
+        <input type="text" id="tvSearch" placeholder="Search TMDB" />
+        <button id="searchTv">Search</button>
+      </div>
+      <form id="tvForm">
+        <input type="hidden" id="tvId" />
+        <input type="text" id="tvTitle" placeholder="Title" required />
+        <textarea id="tvOverview" placeholder="Overview" required></textarea>
+        <input type="text" id="tvPoster" placeholder="Poster URL" />
+        <input type="text" id="tvBackdrop" placeholder="Backdrop URL" />
+        <input type="text" id="tvTrailer" placeholder="Trailer URL" />
+        <input type="text" id="tvCast" placeholder="Cast (comma separated)" />
+        <button type="submit">Save</button>
+        <button type="button" id="cancelTvEdit" hidden>Cancel</button>
+      </form>
+      <ul id="tvList"></ul>
+    </section>
+
+    <section>
+      <h2>Users</h2>
+      <form id="userForm">
+        <input type="text" id="username" placeholder="Username" required />
+        <input type="password" id="password" placeholder="Password" required />
+        <button type="submit">Add User</button>
+      </form>
+      <ul id="userList"></ul>
+    </section>
+  </div>
+  <script src="/admin/admin.js"></script>
+</body>
+</html>
