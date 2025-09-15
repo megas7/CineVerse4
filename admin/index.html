@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Admin Panel</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Admin Panel</h1>
+    <button id="logout">Logout</button>
+    <form id="movieForm">
+      <input type="hidden" id="movieId" />
+      <input type="text" id="title" placeholder="Title" required />
+      <textarea id="overview" placeholder="Overview" required></textarea>
+      <input type="text" id="poster" placeholder="Poster URL" />
+      <input type="text" id="backdrop" placeholder="Backdrop URL" />
+      <input type="text" id="cast" placeholder="Cast (comma separated)" />
+      <button type="submit">Save</button>
+      <button type="button" id="cancelEdit" hidden>Cancel</button>
+    </form>
+    <ul id="movieList"></ul>
+  </div>
+  <script src="/admin/admin.js"></script>
+</body>
+</html>
