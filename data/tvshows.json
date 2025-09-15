@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "title": "Breaking Bad",
+    "overview": "A high school chemistry teacher turned methamphetamine producer navigates the dangers of the criminal underworld.",
+    "poster": "https://image.tmdb.org/t/p/w500/ggFHVNu6YYI5L9pCfOacjizRGt.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/original/tsRy63Mu5cu8etL1X7ZLyf7UP1M.jpg",
+    "cast": [
+      "Bryan Cranston",
+      "Aaron Paul"
+    ],
+    "trailer": "https://www.youtube.com/watch?v=HhesaQXLuRY"
+  },
+  {
+    "id": 2,
+    "title": "Demo Show",
+    "overview": "Test",
+    "poster": "",
+    "backdrop": "",
+    "cast": [],
+    "trailer": ""
+  }
+]

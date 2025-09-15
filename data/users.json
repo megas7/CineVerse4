@@ -1,0 +1,12 @@
+[
+  {
+    "id": 1,
+    "username": "demo",
+    "hash": "$2a$10$u.QsdZVyd4InENcy9XUG6u4R7BncpsbR9f7DmqDveoxW48UUfZo0e"
+  },
+  {
+    "id": 2,
+    "username": "user1",
+    "hash": "$2b$10$r7GLwWsPTiI3GFGRPwNo2OIZK.L0gEVHS26Glss5FPTgr4C4.R8Gu"
+  }
+]

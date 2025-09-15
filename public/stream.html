@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Stream</title>
+  <style>
+    body,html {margin:0;padding:0;background:#000;height:100%;}
+    video {width:100%;height:100%;}
+  </style>
+  <script src="https://cdn.jsdelivr.net/npm/webtorrent@latest/webtorrent.min.js"></script>
+</head>
+<body>
+  <video id="player" controls autoplay></video>
+  <script>
+    const params = new URLSearchParams(location.search);
+    const magnet = params.get('magnet');
+    if (magnet) {
+      const client = new WebTorrent();
+      client.add(magnet, torrent => {
+        const file = torrent.files.find(f => f.name.endsWith('.mp4') || f.name.endsWith('.mkv'));
+        if (file) file.renderTo(document.getElementById('player'));
+      });
+    }
+  </script>
+</body>
+</html>
